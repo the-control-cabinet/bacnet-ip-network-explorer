@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.2.1] - 2026-12-01 (batch 22)
+- **Privacy:** LAN addresses replaced with `192.168.x.…` in the text (and in the repository history) and blanked in three screenshots.
+
 ## [1.2.0] - 2026-11-06
 - Roadmap: v2 with Home Assistant's BACnet integration (default HACS) against the YABE simulator (discovery, COV, prioritised writes), then the plant-points server and the IQ411.
 
